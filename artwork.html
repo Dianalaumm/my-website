@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Artwork</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Diana's drawings</h1>
+    <nav>
+    <a href="./index.html">Home</a>
+    <a href="./music.html">Music</a>
+    <a href="./artwork.html">Artwork</a>
+
+    </nav>
+  </header>
+
+  <main>
+  <section class="gallery">
+    <h2>Gallery</h2>
+    <div class="image-grid">
+      <img src="assets/images/art1.jpg" alt="Artwork 1" class="lightbox-img">
+      <img src="assets/images/art2.jpg" alt="Artwork 2" class="lightbox-img">
+      <img src="assets/images/art3.jpg" alt="Artwork 3" class="lightbox-img">
+      <img src="assets/images/art4.jpg" alt="Artwork 4" class="lightbox-img">
+    </div>
+  </section>
+
+  <!-- Lightbox Overlay -->
+  <div id="lightbox" class="lightbox hidden">
+    <span class="close">&times;</span>
+    <img id="lightbox-img" src="" alt="Zoomed Artwork">
+  </div>
+</main>
+
+
+  <footer>
+    <p>&copy; 2025 Diana Liu. All rights reserved.</p>
+  </footer>
+</body>
+</html>
